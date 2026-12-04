@@ -8,7 +8,9 @@
       {% if site.contact %}
       <p class="footer-contact">
         <a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a><br>
-        <a href="tel:{{ site.contact.phone | replace: ' ', '' }}">{{ site.contact.phone }}</a>
+        {% for phone in site.contact.phones %}
+        <a href="tel:{{ phone | replace: ' ', '' }}">{{ phone }}</a>{% unless forloop.last %}<br>{% endunless %}
+        {% endfor %}
       </p>
       {% endif %}
       <div class="footer-social">

@@ -14,7 +14,9 @@ google_analytics: ""
 # Contact (used in footer, contact page)
 contact:
   email: "kiran@thebestlistindia.com"
-  phone: "+91 8608949297"
+  phones:
+    - "+91 89716 01222"
+    - "+91 8608949297"
 
 # Social links (used in footer)
 social:

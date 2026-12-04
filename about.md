@@ -20,6 +20,6 @@ For a generation that is discerning by nature, borderless by choice, and always,
 
 ## Contact
 
-Reach us at **kiran@thebestlistindia.com** or **+91 8608949297**
+Reach us at **kiran@thebestlistindia.com**, **+91 89716 01222** or **+91 8608949297**
 
 </div>
