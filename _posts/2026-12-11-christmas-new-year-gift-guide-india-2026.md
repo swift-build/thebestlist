@@ -22,22 +22,15 @@ The people who give well in December rarely have bigger budgets or more time. Th
 
 This guide begins there. It is organised by recipient rather than by price, drawn largely from Indian makers and brands, and built for a calendar with Christmas a fortnight away and the New Year close behind it. Wherever you can, order now. Anything physical needs shipping time, and anything that does not, an experience or a voucher, is your safety net.
 
-
-
 ### **FASHION**
 
 ![](/assets/images/posts/screenshot-2026-12-11-at-9.07.05 am.png)
 
 MAX&Co.-**[ Bookbag textured-leather bag - red](https://us.maxandco.com/p-6516066602004-mcabookbag-red)**
 
-
-
-
 ![](/assets/images/posts/viviennejacket.avif)
 
 Taangerine Tiger- **[Vivienne Jacket](https://taangerinetiger.in/collections/mystic-garden/products/vivienne-jacket)**
-
-
 
 ![](/assets/images/posts/screenshot-2026-12-11-at-8.55.53 am.png)
 
@@ -46,7 +39,6 @@ Tribe Amrapali- **[Gold Plated Chinar Leafy Ring](https://www.tribeamrapali.com/
 ![](/assets/images/posts/screenshot-2026-12-11-at-9.08.23 am.png)
 
 Almost Gods- **[Tether Sneaker](https://almostgods.com/products/tether-sneaker?_pos=1&_psq=teather&_psid=89299c19f&_ss=e)**
-
 
 ### **HOME**
 
@@ -58,28 +50,36 @@ Seva Home- [The Imperial Chest Fragrance Gift Set - Ambre 09](https://www.sevaho
 
 Ember-** [ Marvel Oven](https://embercookware.com/pages/marvel-oven)**
 
+
+
+![](/assets/images/posts/screenshot-2026-12-11-at-9.14.36 am.png)
+
+The Wishing Chair- **[Vintage Reverie Wall Plates - Set of 3](https://wishingchair.in/collections/new/products/vintage-reverie-wall-plates-set-of-3)**
+
+
 ### **BEAUTY**
 
 ![](/assets/images/posts/philips-hair-straightening-brush-1-.png)
 
 Philips- **[ Hair Straightener Brush](https://www.amazon.in/Philips-Hair-Straightener-Brush)**
 
-
-
 ![](/assets/images/posts/f3de46anyscwcom00029bb_bb1.avif)
 
 Schwarzkopf Professional - **[Spa Essence range](https://www.nykaa.com/schwarzkopf-professional-spa-essence/c/1207?utm_source=admitad&utm_campaign=2075099_3CemRUWUGKsf8dok8JadAbZ6riWvUMvlzUB6GRkKQCnDsu&tagtag_uid=c758ad993f719b706678611c68176e8b)**
-
-
 
 ### **GOURMET**
 
 ![](/assets/images/posts/moët-chandon_eoy26.jpg)
 
-
 **Moët & Chandon Imperial**
 
+![](/assets/images/posts/the-mediterranean-chip-dip-box-food-stories-₹1500-1-.jpg)
 
+Food Stories**\- The Mediterranean Chip & Dip Box**
+
+![](/assets/images/posts/toffeeboxof20coffee.webp)
+
+Big Bear Farms-** [Coffee Caramel Toffee](https://www.bigbearfarms.in/products/coffee-caramel-toffee-150g?_pos=1&_sid=6a15e5584&_ss=r)**
 
 ### **How to Give Well**
 
@@ -88,8 +88,6 @@ A few principles make the difference between a gift that is merely received and 
 Give to the person, not the occasion. The best presents come from a conversation you half-remember. Edit the box: two lovely things beat ten adequate ones. Pay attention to the wrapping, which is the first thing anyone sees. Include a note, even a short one. And do not hide the receipt: the person who gets the wrong size will be grateful for the exit.
 
 Above all, remember that the present is the evidence of the attention. The price is rarely the point.
-
-
 
 ### **The Point of the Season**
 
