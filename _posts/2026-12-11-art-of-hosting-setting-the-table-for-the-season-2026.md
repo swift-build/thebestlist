@@ -22,11 +22,7 @@ That moment is the whole point of hosting, and it is almost never an accident. B
 
 With Christmas two weeks away and the New Year close behind, December is when most of us are asked to do this at least once. Here is how to do it well.
 
-
-
 ![](/assets/images/posts/tablescaping.webp)
-
-
 
 ### **Begin With a Feeling, Not a Theme**
 
@@ -37,6 +33,84 @@ That feeling decides everything that follows. A table for eight friends who have
 Keep the guest list as honest as the feeling. Fewer people, more attention. A table where everyone can hear each other is worth more than a room where everyone is simply present.
 
 ### **Some inspirational pieces for you to consider**
+
+
+
+![](/assets/images/posts/ron2519.webp)
+
+**Ikebana vase From Klaylist**
+
+![](/assets/images/posts/vintage-birds_1.avif)
+
+
+
+**Vintage Birds -Ivory (Set of 2) From Karo**
+
+
+
+![](/assets/images/posts/8907895165574_1_800x800_ec4e1aa7-35b2-494a-8ed1-52ae4a4f2c29.avif)
+
+**Pure Home & Living Pomegranate Bowl**
+
+
+
+![](/assets/images/posts/screenshot-2026-12-11-at-7.31.43 pm.png)
+
+**Mora Taara Gold Pomegranate Showpiece - Set of 2**
+
+
+
+![](/assets/images/posts/apyigagjhq-493656710_1.avif)
+
+**Ritu Kumar Rust Banki Goblet Glass**
+
+
+
+![](/assets/images/posts/screenshot-2026-12-11-at-7.34.47 pm.png)
+
+
+**Nicobar Ceylon Forest Stack Cookware - Set of 3**
+
+
+
+![](/assets/images/posts/thot29502_1800x1200_3.jpg)
+
+**Tenkaya Oval Platter From Sokka Tableware (Curated by The House of Things)**
+
+![](/assets/images/posts/screenshot-2026-12-11-at-7.39.23 pm.png)
+
+**Veda Essentials Deer Motif Kansa Dinner Set**
+
+
+
+![](/assets/images/posts/screenshot-2026-12-11-at-7.40.42 pm.png)
+
+**Ikiru Madira Karaffe Tall With Stopper**
+
+
+
+![](/assets/images/posts/1431_1512x.avif)
+
+**Plate & Peonie La Menagerie Ottomane Grey Elephant Charger Plate**
+
+
+
+![](/assets/images/posts/img_0003_bd1abe34-9d52-4f0b-b57d-4270507498e8.avif)
+
+**Sammsara Arya 9 Arm Candelabra**
+
+
+
+![](/assets/images/posts/newproject_3_1200x.webp)
+
+
+**Table Mat (Set Of 4) From Coord**
+
+
+
+![](/assets/images/posts/blueplacementpic1_fae24abd-539e-4ac4-86e8-f6c7c0b98b02.avif)
+
+**Karo NEELAMBRI TABLE PLACEMENTS**
 
 
 
