@@ -40,6 +40,12 @@ Tribe Amrapali- **[Gold Plated Chinar Leafy Ring](https://www.tribeamrapali.com/
 
 Almost Gods- **[Tether Sneaker](https://almostgods.com/products/tether-sneaker?_pos=1&_psq=teather&_psid=89299c19f&_ss=e)**
 
+![](/assets/images/posts/charles-keith-holiday-26-campaign-all-for-fur-media-release-p-29.jpg)
+
+Charles & Keith **[Hazel Furry Deer-Print Top Handle Bag - Animal Print Brown](https://luxury.tatacliq.com/charles-keith-brown-hazel-animal-small-satchel/p-mp000000032589764)**
+
+
+
 ### **HOME**
 
 ![](/assets/images/posts/amber.webp)
@@ -50,12 +56,9 @@ Seva Home- [The Imperial Chest Fragrance Gift Set - Ambre 09](https://www.sevaho
 
 Ember-** [ Marvel Oven](https://embercookware.com/pages/marvel-oven)**
 
-
-
 ![](/assets/images/posts/screenshot-2026-12-11-at-9.14.36 am.png)
 
 The Wishing Chair- **[Vintage Reverie Wall Plates - Set of 3](https://wishingchair.in/collections/new/products/vintage-reverie-wall-plates-set-of-3)**
-
 
 ### **BEAUTY**
 
@@ -66,6 +69,29 @@ Philips- **[ Hair Straightener Brush](https://www.amazon.in/Philips-Hair-Straigh
 ![](/assets/images/posts/f3de46anyscwcom00029bb_bb1.avif)
 
 Schwarzkopf Professional - **[Spa Essence range](https://www.nykaa.com/schwarzkopf-professional-spa-essence/c/1207?utm_source=admitad&utm_campaign=2075099_3CemRUWUGKsf8dok8JadAbZ6riWvUMvlzUB6GRkKQCnDsu&tagtag_uid=c758ad993f719b706678611c68176e8b)**
+
+![](/assets/images/posts/hula-hoop-resurfacing-body-lotion-product-image-2-.jpg)
+
+Hula Hoop **\-[ Resurfacing Body Lotion](https://foxtale.in/products/resurfacing-body-lotion?srsltid=AY6E961yJy_6Mmw9mDEJB8SqZYpVG6BnVv07sAKCTDAZNHBZ9UiL94d7)**
+
+
+
+![](/assets/images/posts/lip-up-lip-plumping-balm-all-shades-1-.png)
+
+Lip Up **[Lip Plumping Balm](https://foxtale.in/products/lip-up-plumping-lip-serum?srsltid=AY6E961P46QZ7NVEkxs58EvtC6s6CNPbG36Etq9jLmgYWZ84kUuvb_Ey)**
+
+![](/assets/images/posts/sammmm_ph-lush_inr-700-1-.jpg)
+
+SAMMMM_pH + LUSH**\- [PH CHANGING CHEEK & LIP TINT OIL](https://sammmm.com/products/phlush?variant=67839328977030)**
+
+
+
+![](/assets/images/posts/fraganote_adventcalendar_rs3-999_newlaunches.jpg)
+
+Fraganote** [Advent Calendar](https://fraganote.com/products/fraganote-advent-calendar-a-christmas-wonderland?_pos=1&_sid=42c5a01f2&_ss=r)**
+
+
+
 
 ### **GOURMET**
 
@@ -80,8 +106,6 @@ Food Stories**\- The Mediterranean Chip & Dip Box**
 ![](/assets/images/posts/toffeeboxof20coffee.webp)
 
 Big Bear Farms-** [Coffee Caramel Toffee](https://www.bigbearfarms.in/products/coffee-caramel-toffee-150g?_pos=1&_sid=6a15e5584&_ss=r)**
-
-
 
 ### **How to Give Well**
 
