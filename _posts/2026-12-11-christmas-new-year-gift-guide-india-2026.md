@@ -50,11 +50,11 @@ Charles & Keith **[Hazel Furry Deer-Print Top Handle Bag - Animal Print Brown](h
 
 ![](/assets/images/posts/amber.webp)
 
-Seva Home- [The Imperial Chest Fragrance Gift Set - Ambre 09](https://www.sevahome.in/products/the-imperial-chest-fragrance-gift-set-ambre-09)
+Seva Home- **[The Imperial Chest Fragrance Gift Set - Ambre 09](https://www.sevahome.in/products/the-imperial-chest-fragrance-gift-set-ambre-09)**
 
 ![](/assets/images/posts/embermarvel.png)
 
-Ember-** [ Marvel Oven](https://embercookware.com/pages/marvel-oven)**
+Ember-** [Marvel Oven](https://embercookware.com/pages/marvel-oven)**
 
 ![](/assets/images/posts/screenshot-2026-12-11-at-9.14.36 am.png)
 
@@ -88,7 +88,7 @@ SAMMMM_pH + LUSH**\- [PH CHANGING CHEEK & LIP TINT OIL](https://sammmm.com/produ
 
 ![](/assets/images/posts/fraganote_adventcalendar_rs3-999_newlaunches.jpg)
 
-Fraganote** [Advent Calendar](https://fraganote.com/products/fraganote-advent-calendar-a-christmas-wonderland?_pos=1&_sid=42c5a01f2&_ss=r)**
+Fraganote-  **[Advent Calendar](https://fraganote.com/products/fraganote-advent-calendar-a-christmas-wonderland?_pos=1&_sid=42c5a01f2&_ss=r)**
 
 
 
@@ -101,11 +101,11 @@ Fraganote** [Advent Calendar](https://fraganote.com/products/fraganote-advent-ca
 
 ![](/assets/images/posts/the-mediterranean-chip-dip-box-food-stories-₹1500-1-.jpg)
 
-Food Stories**\- The Mediterranean Chip & Dip Box**
+Food Stories**\- [The Mediterranean Chip & Dip Box](https://www.foodstories.shop/)**
 
 ![](/assets/images/posts/toffeeboxof20coffee.webp)
 
-Big Bear Farms-** [Coffee Caramel Toffee](https://www.bigbearfarms.in/products/coffee-caramel-toffee-150g?_pos=1&_sid=6a15e5584&_ss=r)**
+Big Bear Farms ** [Coffee Caramel Toffee](https://www.bigbearfarms.in/products/coffee-caramel-toffee-150g?_pos=1&_sid=6a15e5584&_ss=r)**
 
 ### **How to Give Well**
 
