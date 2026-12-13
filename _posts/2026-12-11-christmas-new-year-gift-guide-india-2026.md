@@ -44,8 +44,6 @@ Almost Gods- **[Tether Sneaker](https://almostgods.com/products/tether-sneaker?_
 
 Charles & Keith **[Hazel Furry Deer-Print Top Handle Bag - Animal Print Brown](https://luxury.tatacliq.com/charles-keith-brown-hazel-animal-small-satchel/p-mp000000032589764)**
 
-
-
 ### **HOME**
 
 ![](/assets/images/posts/amber.webp)
@@ -74,8 +72,6 @@ Schwarzkopf Professional - **[Spa Essence range](https://www.nykaa.com/schwarzk
 
 Hula Hoop **\-[ Resurfacing Body Lotion](https://foxtale.in/products/resurfacing-body-lotion?srsltid=AY6E961yJy_6Mmw9mDEJB8SqZYpVG6BnVv07sAKCTDAZNHBZ9UiL94d7)**
 
-
-
 ![](/assets/images/posts/lip-up-lip-plumping-balm-all-shades-1-.png)
 
 Lip Up **[Lip Plumping Balm](https://foxtale.in/products/lip-up-plumping-lip-serum?srsltid=AY6E961P46QZ7NVEkxs58EvtC6s6CNPbG36Etq9jLmgYWZ84kUuvb_Ey)**
@@ -84,12 +80,13 @@ Lip Up **[Lip Plumping Balm](https://foxtale.in/products/lip-up-plumping-lip-ser
 
 SAMMMM_pH + LUSH**\- [PH CHANGING CHEEK & LIP TINT OIL](https://sammmm.com/products/phlush?variant=67839328977030)**
 
-
-
 ![](/assets/images/posts/fraganote_adventcalendar_rs3-999_newlaunches.jpg)
 
 Fraganote-  **[Advent Calendar](https://fraganote.com/products/fraganote-advent-calendar-a-christmas-wonderland?_pos=1&_sid=42c5a01f2&_ss=r)**
 
+![](/assets/images/posts/screenshot-2026-12-13-at-11.44.59 am.png)
+
+Unbound- **[Overnight Recharge Gel, SPF + Hydration Defense Gel  & Face + Beard Cleanser ](https://unbound-lifestyle.com/)**
 
 
 
@@ -106,6 +103,14 @@ Food Stories**\- [The Mediterranean Chip & Dip Box](https://www.foodstories.shop
 ![](/assets/images/posts/toffeeboxof20coffee.webp)
 
 Big Bear Farms ** [Coffee Caramel Toffee](https://www.bigbearfarms.in/products/coffee-caramel-toffee-150g?_pos=1&_sid=6a15e5584&_ss=r)**
+
+
+
+![](/assets/images/posts/screenshot-2026-12-13-at-11.43.10 am.png)
+
+Fit Feast- **[Cookie Fudge Peanut Butter](https://fitfeast.in/products/cookie-fudge-peanut-butter?_pos=1&_psq=Cookie+Fudge+Peanut+Butter&_psid=b16aa594b&_ss=e)**
+
+
 
 ### **How to Give Well**
 
