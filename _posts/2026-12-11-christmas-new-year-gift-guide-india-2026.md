@@ -40,9 +40,32 @@ Tribe Amrapali- **[Gold Plated Chinar Leafy Ring](https://www.tribeamrapali.com/
 
 Almost Gods- **[Tether Sneaker](https://almostgods.com/products/tether-sneaker?_pos=1&_psq=teather&_psid=89299c19f&_ss=e)**
 
+
+
 ![](/assets/images/posts/charles-keith-holiday-26-campaign-all-for-fur-media-release-p-29.jpg)
 
 Charles & Keith **[Hazel Furry Deer-Print Top Handle Bag - Animal Print Brown](https://luxury.tatacliq.com/charles-keith-brown-hazel-animal-small-satchel/p-mp000000032589764)**
+
+
+
+![](/assets/images/posts/op-10320-c03-56-2.avif)
+
+Opium Eyewear- **[Valhalla Women UV Protection Cat Eye Sunglasses](https://www.opiumeyewear.com/products/op-10320-c03-valhalla-brown-women-cat-eye-sunglasses)**
+
+
+
+![](/assets/images/posts/screenshot-2026-12-16-at-5.46.19 pm.png)
+
+
+
+Chupps- **[Matcha Sliders ](https://chupps.com/products/matcha-sliders?variant=67459794337950)**
+
+
+
+![](/assets/images/posts/screenshot-2026-12-16-at-5.47.30 pm.png)
+
+
+The Bear House- **[CARDENAS-TL  Teal Oversized Elevated Sweater with Abstract Fuzzy Knit Pattern](https://thebearhouse.com/products/cardenas-tl)**
 
 ### **HOME**
 
@@ -70,11 +93,11 @@ Schwarzkopf Professional - **[Spa Essence range](https://www.nykaa.com/schwarzk
 
 ![](/assets/images/posts/hula-hoop-resurfacing-body-lotion-product-image-2-.jpg)
 
-Hula Hoop **\-[ Resurfacing Body Lotion](https://foxtale.in/products/resurfacing-body-lotion?srsltid=AY6E961yJy_6Mmw9mDEJB8SqZYpVG6BnVv07sAKCTDAZNHBZ9UiL94d7)**
+Foxtale Hula Hoop **\-[ Resurfacing Body Lotion](https://foxtale.in/products/resurfacing-body-lotion?srsltid=AY6E961yJy_6Mmw9mDEJB8SqZYpVG6BnVv07sAKCTDAZNHBZ9UiL94d7)**
 
 ![](/assets/images/posts/lip-up-lip-plumping-balm-all-shades-1-.png)
 
-Lip Up **[Lip Plumping Balm](https://foxtale.in/products/lip-up-plumping-lip-serum?srsltid=AY6E961P46QZ7NVEkxs58EvtC6s6CNPbG36Etq9jLmgYWZ84kUuvb_Ey)**
+Foxtale Lip Up **[Lip Plumping Balm](https://foxtale.in/products/lip-up-plumping-lip-serum?srsltid=AY6E961P46QZ7NVEkxs58EvtC6s6CNPbG36Etq9jLmgYWZ84kUuvb_Ey)**
 
 ![](/assets/images/posts/sammmm_ph-lush_inr-700-1-.jpg)
 
@@ -87,6 +110,24 @@ Fraganote-  **[Advent Calendar](https://fraganote.com/products/fraganote-advent-
 ![](/assets/images/posts/screenshot-2026-12-13-at-11.44.59 am.png)
 
 Unbound- **[Overnight Recharge Gel, SPF + Hydration Defense Gel  & Face + Beard Cleanser ](https://unbound-lifestyle.com/)**
+
+
+
+![](/assets/images/posts/screenshot-2026-12-16-at-5.45.24 pm.png)
+
+
+
+Mom's Therapy- **[Nisha - A Ritual for Night-Time Care ](https://www.momstherapy.in/)**
+
+
+
+![](/assets/images/posts/manmatterschristmas.jpeg)
+
+
+
+Man Matters**\- [Anti - Dandruff Pro Kit](https://manmatters.com/dp/advance-ads/2025060)**
+
+
 
 
 
@@ -104,11 +145,13 @@ Food Stories**\- [The Mediterranean Chip & Dip Box](https://www.foodstories.shop
 
 Big Bear Farms ** [Coffee Caramel Toffee](https://www.bigbearfarms.in/products/coffee-caramel-toffee-150g?_pos=1&_sid=6a15e5584&_ss=r)**
 
-
-
 ![](/assets/images/posts/screenshot-2026-12-13-at-11.43.10 am.png)
 
 Fit Feast- **[Cookie Fudge Peanut Butter](https://fitfeast.in/products/cookie-fudge-peanut-butter?_pos=1&_psq=Cookie+Fudge+Peanut+Butter&_psid=b16aa594b&_ss=e)**
+
+![](/assets/images/posts/mithaimas.png)
+
+Saffron & Mishri- **[Mithaimas](https://saffronandmishri.com/collections/christmas-edition/products/mithaimas)**
 
 
 
