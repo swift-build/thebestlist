@@ -65,8 +65,6 @@ There is a zen element to working with colour, an internal compass that tells on
 
 ![](/assets/images/posts/91.jpg)
 
-
-
 **You aim for weightless elegance, yet your work is intricate. How do you keep embellishment light on the body?**
 
 There is a misconception that fashion and comfort cannot go together. That is just lazy design. We all want to feel buoyed and joyous. Gossamer-like fabric and weightless appliqué bring an ethereal quality to clothes, which I enjoy.
@@ -85,11 +83,7 @@ As we move, as culture shifts, as traditions adapt, design too must change. It m
 
 I continue to learn every day from them. The shared knowledge is what drives craft further. Why not? How else? What if? Let us try. These simple words shift tectonic plates, I believe.
 
-
-
 ![](/assets/images/posts/whatsapp-image-2026-10-28-at-10.08.58-am.jpeg)
-
-
 
 **Your work spans NMACC uniforms, costumes for period films and a store in Kala Ghoda. Does the visual language stay the same across all of them, or does it change with the brief?**
 
@@ -103,8 +97,6 @@ Our first store in Kala Ghoda, Mumbai, is a glimpse into my world: the things I 
 
 ![](/assets/images/posts/look-33-1458.jpg)
 
-
-
 **Your clients span generations and silhouettes. How do you design for that range without losing a point of view?**
 
 As a designer, I offer joy, confidence and assurance. That is my point of view for a client. It is a dialogue with the client, and the spectrum is wide enough to adapt my vision to their needs. Whether it is a spectrum of generations, different body types or even personalities, I am genuinely delighted to dress them, listen to them and see them smile when they put on something designed by me.
@@ -112,6 +104,16 @@ As a designer, I offer joy, confidence and assurance. That is my point of view f
 **Finish the sentence: a Nachiket Barve piece should always...**
 
 ...make you feel like your best version.
+
+![](/assets/images/posts/ananyanachikey.jpeg)
+
+![](/assets/images/posts/the-allure-of-black-white.-timeless.-elegant.-modern.-and-for-everyone…-🖤🤍🖤🤍🖤🤍🖤🤍🖤🤍🖤🤍🖤🤍🖤🤍step-i.jpg)
+
+![](/assets/images/posts/poetry-in-pink-the-gorgeous-kriti-sanon-looking-ethereal-in-our-blush-pink-babylon-embroidered-l.jpg)
+
+
+
+![](/assets/images/posts/ravissant-in-red-the-gorgeous-kiara-advani-looking-ethereal-in-our-rich-red-moonflower-embroider.jpg)
 
 **The Thread That Runs Through It**
 
