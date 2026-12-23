@@ -22,67 +22,49 @@ It is also, increasingly, the season in which Indian hosts reach for Indian bran
 
 This is the edit: the homegrown gourmet brands worth building a winter table around, for hosting, for gifting, and for the plain pleasure of eating well at home.
 
-
-
 ![](/assets/images/posts/raspberryavcvi.png)
 
 **Saffron & Mishri : Raspberry Kaju Katli Bar**
-
-
 
 ![](/assets/images/posts/whatsapp-image-2026-12-17-at-5.47.27-pm.jpeg)
 
 **HADŌ: Crafted Soda**
 
-
-
 ![](/assets/images/posts/foodstories_a-merry-mingle-cheese-platter.jpeg)
 
 **Foodstories: A Merry Mingle Cheese Platter**
-
-
 
 ![](/assets/images/posts/winter-bounty-cake.jpeg)
 
 **Miam Pâtisserie: Winter Bounty Cake**
 
-
-
 ![](/assets/images/posts/le_pure_chocolatier_20-4-20257413.webp)
-
-
 
 **Le Pure Chocolatier: Edible Chocolate Cigars Box**
 
-
-
 ![](/assets/images/posts/oil-mixology-kit-1-.jpeg)
 
-
-
 **Gulab Goodness: Oil Mixology Kit**
-
-
 
 ![](/assets/images/posts/2_d4883ea9-aee5-4b63-9600-a0f0b31c2308.avif)
 
 **Chefling: Sushi Kit For 4**
 
-
-
 ![](/assets/images/posts/screenshot-2026-12-22-at-5.00.15 pm.png)
 
-
-
 **Small Batch: Truffle-Infused Chilli Oil** 
+
+
+
+![](/assets/images/posts/meukow-xpresso.png)
+
+**Aspri Spirits: Meukow Xpresso**
 
 
 
 ![](/assets/images/posts/image-14-1.webp)
 
 **Big Sam's: Beluga Caviar**
-
-
 
 ### **Putting the Table Together**
 
@@ -98,11 +80,7 @@ The aim is not to buy everything. It is to choose a handful of excellent things 
 
 **Serve with ease.** Set out what you can in advance, and keep the last-minute work minimal so that you can sit down with your guests.
 
-
-
 ![](/assets/images/posts/dscf2329_957fea95-b8c7-4750-a90a-19c9accbeabe.webp)
-
-
 
 ### **For Giving, Too**
 
