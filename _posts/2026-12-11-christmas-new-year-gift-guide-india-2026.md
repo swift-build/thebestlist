@@ -40,30 +40,19 @@ Tribe Amrapali- **[Gold Plated Chinar Leafy Ring](https://www.tribeamrapali.com/
 
 Almost Gods- **[Tether Sneaker](https://almostgods.com/products/tether-sneaker?_pos=1&_psq=teather&_psid=89299c19f&_ss=e)**
 
-
-
 ![](/assets/images/posts/charles-keith-holiday-26-campaign-all-for-fur-media-release-p-29.jpg)
 
 Charles & Keith **[Hazel Furry Deer-Print Top Handle Bag - Animal Print Brown](https://luxury.tatacliq.com/charles-keith-brown-hazel-animal-small-satchel/p-mp000000032589764)**
-
-
 
 ![](/assets/images/posts/op-10320-c03-56-2.avif)
 
 Opium Eyewear- **[Valhalla Women UV Protection Cat Eye Sunglasses](https://www.opiumeyewear.com/products/op-10320-c03-valhalla-brown-women-cat-eye-sunglasses)**
 
-
-
 ![](/assets/images/posts/screenshot-2026-12-16-at-5.46.19 pm.png)
-
-
 
 Chupps- **[Matcha Sliders ](https://chupps.com/products/matcha-sliders?variant=67459794337950)**
 
-
-
 ![](/assets/images/posts/screenshot-2026-12-16-at-5.47.30 pm.png)
-
 
 The Bear House- **[CARDENAS-TL  Teal Oversized Elevated Sweater with Abstract Fuzzy Knit Pattern](https://thebearhouse.com/products/cardenas-tl)**
 
@@ -111,25 +100,19 @@ Fraganote-  **[Advent Calendar](https://fraganote.com/products/fraganote-advent-
 
 Unbound- **[Overnight Recharge Gel, SPF + Hydration Defense Gel  & Face + Beard Cleanser ](https://unbound-lifestyle.com/)**
 
-
-
 ![](/assets/images/posts/screenshot-2026-12-16-at-5.45.24 pm.png)
-
-
 
 Mom's Therapy- **[Nisha - A Ritual for Night-Time Care ](https://www.momstherapy.in/)**
 
-
-
 ![](/assets/images/posts/manmatterschristmas.jpeg)
-
-
 
 Man Matters**\- [Anti - Dandruff Pro Kit](https://manmatters.com/dp/advance-ads/2025060)**
 
 
 
+![](/assets/images/posts/screenshot-2026-12-23-at-11.23.58 am.png)
 
+Oriflame- **[Blush Worthy Lip & Cheek Jelly Stick](https://in.oriflame.com/products/product?code=47842)**
 
 ### **GOURMET**
 
@@ -152,8 +135,6 @@ Fit Feast- **[Cookie Fudge Peanut Butter](https://fitfeast.in/products/cookie-fu
 ![](/assets/images/posts/mithaimas.png)
 
 Saffron & Mishri- **[Mithaimas](https://saffronandmishri.com/collections/christmas-edition/products/mithaimas)**
-
-
 
 ### **How to Give Well**
 
