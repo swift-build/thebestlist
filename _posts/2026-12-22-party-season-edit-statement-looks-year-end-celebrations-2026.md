@@ -24,6 +24,16 @@ The party season is the one stretch of the year in which a statement is welcome.
 
 **Rooted set in Brown from Dusha + Amai** 
 
+![](/assets/images/posts/screenshot-2026-12-23-at-11.25.49 am.png)
+
+**Aisha Rao- Interstructa - grey soft tulle bodycon set**
+
+
+
+![](/assets/images/posts/screenshot-2026-12-23-at-11.26.48 am.png)
+
+**AKIOK Anamika Khanna**
+
 ![](/assets/images/posts/crystal-majesty-hangover-by-saachi-1.jpg)
 
 **Crystal Majesty - Hangover by Saachi**
@@ -36,24 +46,37 @@ The party season is the one stretch of the year in which a statement is welcome.
 
 **Kaira Set – Shop Mauve**
 
+![](/assets/images/posts/screenshot-2026-12-23-at-11.27.31 am.png)
+
+**Melides Dress from Summer Away**
+
+
+
 ![](/assets/images/posts/dsc05567_1.avif)
 
 **EDEN WHITE FLOWER CRYSTAL TOP from Realm By Vaishali**
-
 
 ![](/assets/images/posts/8d9123cb-5403-4b22-9af9-67763036cd25.jpg.jpeg)
 
 **ERICA DRESS from Evie Rose**
 
+
+
+![](/assets/images/posts/screenshot-2026-12-23-at-11.29.42 am.png)
+
+**Saaksha & Kinni- Floraison**
+
 ![](/assets/images/posts/dsc06959.jpg)
 
 **Gold Dress from Ayamik**
 
-
-
 ![](/assets/images/posts/nalapink-03683_hm.avif)
 
 **Nala - Sheen Pink from Rareism**
+
+![](/assets/images/posts/screenshot-2026-12-23-at-11.30.19 am.png)
+
+**Rohit Gandhi+Rahul Khanna- Noir Botanica**
 
 ![](/assets/images/posts/mannatt.jpeg)
 
@@ -63,11 +86,16 @@ The party season is the one stretch of the year in which a statement is welcome.
 
 **Naomi from GKD. Edit** 
 
+
+
+![](/assets/images/posts/screenshot-2026-12-23-at-11.30.54 am.png)
+
+**Malayha Gown by Anita Dongre**
+
+
 ![](/assets/images/posts/apxik_ss_357.avif)
 
 **Adaline Co ord set with Scarf from Raison D'etre Atelier**
-
-
 
 ### **Dress for the Photograph and the Dance Floor**
 
