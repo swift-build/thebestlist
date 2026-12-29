@@ -8,6 +8,7 @@ author: Kiran
 author_image: /assets/images/posts/kiran.jpg
 categories:
   - Lifestyle
+image: /assets/images/posts/tbl-banner-best-of-.png
 featured: false
 meta_title: "The Best of 2026: The Brands, People and Experiences That Defined
   India's Year in Style, Food, Travel and Celebration"
@@ -79,6 +80,16 @@ Founded on the design vision of Alay Somani, MHARI's collections are individuall
 **NeoSapien**
 
 NeoSapien is bringing AI closer to everyday life with Neo 1, its homegrown AI wearable designed to act as a personal assistant and second brain. From capturing conversations and summarising meetings to helping users stay on top of ideas, tasks and everyday interactions, the device is reimagining how people use technology in their daily lives. The innovation is translating into impressive business momentum, with NeoSapien recording 41.2X growth in gross sales in just 10 months, reaching ₹7 crore in October 2026 and selling over 22,000 devices.
+
+
+
+![](/assets/images/posts/press_hero.avif)
+
+
+
+**Novology**
+
+Novology is a science-backed skincare brand by Hindustan Unilever Limited (HUL), founded in 2023. Co-created with leading Indian dermatologists, the brand combines over 100 years of Unilever research with patented technologies to address common skin concerns through targeted, clinically validated solutions. Its product portfolio focuses on five key concerns: acne, pigmentation, dry skin and skin barrier repair, sun protection, and anti-ageing. Novology uses four patented technologies, including TT-2 for acne, HNR-3 for pigmentation, Hya-B5 for hydration and barrier care, and Elastinol ANP4 for anti-ageing. With a focus on efficacy, science-led formulations and visible results, Novology aims to move beyond skincare trends and offer solutions that address the root causes of skin concerns. The brand caters to consumers seeking effective, dermatologist co-created skincare that fits seamlessly into their daily routines, encouraging a more informed and results-driven approach to skincare.
 
 
 
